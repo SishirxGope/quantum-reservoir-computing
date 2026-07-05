@@ -1,0 +1,3 @@
+nonlinear_task_reservoir_NRMSE=0.4858
+nonlinear_task_raw_NRMSE=1.0024
+total_memory_capacity=5.0764
